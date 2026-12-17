@@ -1,0 +1,1 @@
+window.addEventListener('load',function(){if(window.AndroidSave&&window.MarcFile){MarcFile.prototype.save=function(){var u=this._u8array,t='';for(var i=0;i<u.length;i+=32768)t+=String.fromCharCode.apply(null,u.subarray(i,i+32768));AndroidSave.save(this.fileName,btoa(t));};}});

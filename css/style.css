@@ -1,0 +1,41 @@
+:root{--bg:#0b0d17;--card:#151a2c;--line:#2c3458;--fg:#e8ecff;--mut:#98a2c8;--a:#22d3ee;--b:#e879f9;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;width:100%;overflow-x:hidden;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,sans-serif;padding:12px}
+.hidden{display:none}
+#header,#the-editor,#dragzone{max-width:760px;margin:0 auto 12px}
+.hd,.card,#tab-weapons,#tab-bows,#tab-shields,#tab-clothes,#tab-materials,#tab-food,#tab-other,#tab-master,#dragzone{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
+.hd{text-align:center;border-color:var(--a)}
+.title{font-size:24px;font-weight:800;text-shadow:0 0 14px var(--b)}
+.sub,.note{color:var(--mut);font-size:13px}.note{text-align:center;margin-bottom:10px}
+#toolbar .columns{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center;font-size:0}
+#span-version{grid-column:1/-1;font-size:12px;color:var(--mut)}
+button,.button,select,input[type=text],input[type=number]{font:inherit;font-size:15px;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px;min-height:40px;padding:6px 10px;max-width:100%}
+button{cursor:pointer}
+input,select{width:100%}input[type=checkbox]{width:22px;height:22px;accent-color:var(--a)}
+:focus-visible{outline:2px solid var(--a)}
+.tab-button{display:flex;flex-direction:column;align-items:center;padding:6px 0;background:var(--card)}
+.tab-button::after{content:attr(title);font-size:10px;color:var(--mut);max-width:100%;overflow:hidden;white-space:nowrap}
+.tab-icon{width:32px;height:32px;background:url(../assets/tabs.png) 0 0/320px;filter:brightness(0) invert(.9)}
+.weapons{background-position-x:-32px}.bows{background-position-x:-64px}.shields{background-position-x:-96px}.clothes{background-position-x:-128px}.materials{background-position-x:-160px}.food{background-position-x:-192px}.other{background-position-x:-224px}.horses{background-position-x:-256px}.master{background-position-x:-288px}
+i.home,i.weapons,i.bows,i.shields,i.clothes,i.materials,i.food,i.other,i.horses,i.master{display:block}
+#toolbar .button{grid-column:span 5;font-weight:700}
+.colored,.tab-button.active{background:linear-gradient(135deg,var(--a),var(--b));color:#0b0d17;border-color:transparent}
+.tab-button.active i{filter:brightness(0)}.tab-button.active::after{color:#0b0d17;font-weight:700}
+#tab-weapons,#tab-bows,#tab-shields,#tab-clothes,#tab-materials,#tab-food,#tab-other,#tab-horses,#tab-master,#add-item-button{display:none}
+h3{margin:0 0 8px;color:var(--a);font-size:17px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:6px 0}
+.row>.columns{flex:1 1 90px}.row>.six,.row>.seven,.row>.nine,.row>.ten{flex:3 1 170px}
+.text-center{text-align:center}.text-right{text-align:right}
+.row-items{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px 10px 10px;margin-bottom:8px}
+.row-items img{max-width:100%}.item-number{position:absolute;top:2px;left:8px;font-size:11px;color:var(--mut)}
+.clickable{cursor:pointer}a{color:var(--a)}
+#tab-master{overflow-x:auto}table{border-collapse:collapse;max-width:100%}
+#dragzone{text-align:center;border:2px dashed var(--a)}
+#dragzone input,#dragzone button{width:100%;margin-top:8px}
+.dialog-overlay{background:rgba(0,0,0,.7)}
+.dialog-overlay:not(.active),.dialog:not(.active){display:none!important}
+.dialog{width:max-content;max-width:92%;max-height:80vh;overflow:auto;background:var(--card);border:1px solid var(--a);border-radius:16px;padding:16px}
+.buttons{display:flex;gap:8px;justify-content:center;margin-top:16px}
+.tooltip{visibility:hidden;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:12px}
+.tooltip.visible{visibility:visible}
